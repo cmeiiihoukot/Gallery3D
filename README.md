@@ -1,4 +1,4 @@
-# Gallery3D SDL
+# Gallery3D SDL Amogus (sus)
 
 A C++17 / SDL3 port of the Cooliris 3D photo wall from Android. Runs on Windows,
 Linux, macOS, Android, iOS and LG webOS TVs.
